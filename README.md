@@ -17,3 +17,5 @@ Rapport de couverture : `target/site/jacoco/index.html`.
 docker build -t roombook-api .
 docker run --rm roombook-api
 ```
+
+CI : GitHub Actions (`.github/workflows/ci.yml`).
