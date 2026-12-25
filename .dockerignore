@@ -6,3 +6,6 @@ mvnw.cmd
 *.iml
 .idea
 .vscode
+
+# state (mot de passe en clair) et providers Terraform
+infra
